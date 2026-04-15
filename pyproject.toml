@@ -60,7 +60,7 @@ dev-mkdocs = [
   "mkdocs-gen-files == 0.6.0",
   "mkdocs-literate-nav == 0.6.2",
   "mkdocs-macros-plugin == 1.5.0",
-  "mkdocs-material == 9.7.3",
+  "mkdocs-material == 9.7.6",
   "mkdocstrings[python] == 1.0.3",
   "mkdocstrings-python == 2.0.3",
   "frequenz-repo-config[lib] == 0.16.0",
